@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/agentinspector.tsx","./src/components/agentledger.tsx","./src/components/agentmarks.tsx","./src/components/burnchronogram.tsx","./src/components/segmentedgauge.tsx","./src/utils/format.ts"],"version":"5.9.3"}
