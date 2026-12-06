@@ -1,0 +1,18 @@
+# Dependencies & build outputs
+web/node_modules/
+web/dist/
+native/.build/
+native/.swiftpm/
+dist/
+*.app/
+*.dmg
+*.zip
+.icon.iconset/
+.icon_1024.png
+.AppIcon.icns
+
+# OS / Editor
+.DS_Store
+*.swp
+.env
+.env.*
